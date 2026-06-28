@@ -11,7 +11,7 @@ import { useInView } from 'react-intersection-observer';
  * Accents: Green/Brown
  */
 
-const backgroundMusic = "/ama_anjana_flute.mp3";
+const backgroundMusic = "/Kenny_G_-_Forever_In_Love_-_krasivyj_saksofon_krasivaya_melodiya_-_legkoe_nenavyazchivoe_slushanie_Easy_(mp3.pm).mp3";
 const googleScriptUrl = import.meta.env.VITE_GOOGLE_SCRIPT_URL?.trim() || "";
 
 /** iOS / Android block unmuted autoplay; iPadOS may report as MacIntel. */
